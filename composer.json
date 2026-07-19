@@ -1,0 +1,23 @@
+{
+    "name": "ochen-studio/yii2-web",
+    "description": "Web component for yii2 templates",
+    "type": "yii-component",
+    "license": "BSD-3-Clause",
+    "require": {
+        "php": ">=7.3",
+        "yiisoft/yii2": "~2.0.25",
+        "ochen-studio/yii2-base": "^2.1",
+        "ochen-studio/yii2-model": "~1.0.0"
+    },
+    "authors": [
+        {
+            "name": "Ochen Studio",
+            "email": "hello@ochen.team"
+        }
+    ],
+    "autoload": {
+        "psr-4": {
+            "ochen\\web\\": "src/"
+        }
+    }
+}
